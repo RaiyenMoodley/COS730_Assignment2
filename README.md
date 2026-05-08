@@ -70,13 +70,3 @@ cd OptimisedSubmissionandReviewSystem/src
 javac *.java
 java Main
 ```
-
-## Notes
-
-- This codebase is educational and designed to illustrate architecture and optimization choices.
-- Both versions currently use in-memory/mock behavior (for example fixed reviewer lists and scores).
-- You can extend either version by adding:
-  - dynamic reviewer allocation
-  - persistence layer integration
-  - richer validation and policy rules
-  - automated tests and performance harnesses
